@@ -1,0 +1,22 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "[u32; 5]",
+  "definitions": {
+    "[u32; 5]": {
+      "Sequence": {
+        "length_width": 0,
+        "length_range": {
+          "start": 5,
+          "end": 5
+        },
+        "elements": "u32"
+      }
+    },
+    "u32": {
+      "Primitive": 4
+    }
+  }
+}

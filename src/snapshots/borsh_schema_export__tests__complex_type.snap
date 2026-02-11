@@ -1,0 +1,104 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "Player",
+  "definitions": {
+    "()": {
+      "Primitive": 0
+    },
+    "(String, u32)": {
+      "Tuple": [
+        "String",
+        "u32"
+      ]
+    },
+    "(f64, f64)": {
+      "Tuple": [
+        "f64",
+        "f64"
+      ]
+    },
+    "HashMap<String, u32>": {
+      "Sequence": {
+        "length_width": 4,
+        "length_range": {
+          "start": 0,
+          "end": 4294967295
+        },
+        "elements": "(String, u32)"
+      }
+    },
+    "Option<(f64, f64)>": {
+      "Enum": {
+        "tag_width": 1,
+        "variants": [
+          [
+            0,
+            "None",
+            "()"
+          ],
+          [
+            1,
+            "Some",
+            "(f64, f64)"
+          ]
+        ]
+      }
+    },
+    "Player": {
+      "Struct": [
+        [
+          "name",
+          "String"
+        ],
+        [
+          "level",
+          "u8"
+        ],
+        [
+          "scores",
+          "Vec<u32>"
+        ],
+        [
+          "position",
+          "Option<(f64, f64)>"
+        ],
+        [
+          "inventory",
+          "HashMap<String, u32>"
+        ]
+      ]
+    },
+    "String": {
+      "Sequence": {
+        "length_width": 4,
+        "length_range": {
+          "start": 0,
+          "end": 4294967295
+        },
+        "elements": "u8"
+      }
+    },
+    "Vec<u32>": {
+      "Sequence": {
+        "length_width": 4,
+        "length_range": {
+          "start": 0,
+          "end": 4294967295
+        },
+        "elements": "u32"
+      }
+    },
+    "f64": {
+      "Primitive": 8
+    },
+    "u32": {
+      "Primitive": 4
+    },
+    "u8": {
+      "Primitive": 1
+    }
+  }
+}

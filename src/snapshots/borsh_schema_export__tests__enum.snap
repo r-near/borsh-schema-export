@@ -1,0 +1,39 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "Either",
+  "definitions": {
+    "Either": {
+      "Enum": {
+        "tag_width": 1,
+        "variants": [
+          [
+            0,
+            "Left",
+            "Either__Left"
+          ],
+          [
+            1,
+            "Right",
+            "Either__Right"
+          ]
+        ]
+      }
+    },
+    "Either__Left": {
+      "Struct": [
+        "u32"
+      ]
+    },
+    "Either__Right": {
+      "Struct": [
+        "u32"
+      ]
+    },
+    "u32": {
+      "Primitive": 4
+    }
+  }
+}

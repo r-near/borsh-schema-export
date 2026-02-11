@@ -1,0 +1,31 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "(u32, String)",
+  "definitions": {
+    "(u32, String)": {
+      "Tuple": [
+        "u32",
+        "String"
+      ]
+    },
+    "String": {
+      "Sequence": {
+        "length_width": 4,
+        "length_range": {
+          "start": 0,
+          "end": 4294967295
+        },
+        "elements": "u8"
+      }
+    },
+    "u32": {
+      "Primitive": 4
+    },
+    "u8": {
+      "Primitive": 1
+    }
+  }
+}

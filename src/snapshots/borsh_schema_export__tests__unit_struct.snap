@@ -1,0 +1,12 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "Unit",
+  "definitions": {
+    "Unit": {
+      "Struct": null
+    }
+  }
+}

@@ -1,0 +1,18 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "TuplePair",
+  "definitions": {
+    "TuplePair": {
+      "Struct": [
+        "u32",
+        "u32"
+      ]
+    },
+    "u32": {
+      "Primitive": 4
+    }
+  }
+}

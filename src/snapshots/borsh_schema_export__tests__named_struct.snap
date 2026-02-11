@@ -1,0 +1,24 @@
+---
+source: src/lib.rs
+expression: json
+---
+{
+  "declaration": "Pair",
+  "definitions": {
+    "Pair": {
+      "Struct": [
+        [
+          "first",
+          "u32"
+        ],
+        [
+          "second",
+          "u32"
+        ]
+      ]
+    },
+    "u32": {
+      "Primitive": 4
+    }
+  }
+}
